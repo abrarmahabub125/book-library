@@ -13,7 +13,7 @@ export const AuthProvider = ({ children }) => {
   }, []);
 
   const login = (userData) => {
-    localStorage.setItem("user", JSON.stringify(userData));
+    // localStorage.setItem("user", JSON.stringify(userData));
     localStorage.setItem("user_id", userData.id);
     setUser(userData); // 🔥 THIS triggers re-render everywhere
   };
